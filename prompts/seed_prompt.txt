@@ -1,0 +1,19 @@
+Turn this approved scan hit into a **Seed of Change** record.
+
+INPUT JSON:
+$hit_json
+
+SCHEMA (output JSON):
+{
+  "Headline": "",
+  "Short Description": "",
+  "URL": "$link",
+  "Mature Description": "",
+  "Category/Tag?": "<Collapse|Renewal|Renewal/Proximity to collapse>",
+  "Contributor": "",
+  "PESTLE Category": "<comma-separated STEEPLE>",
+  "Bespoke Tags": "<tag1; tag2; tag3>"
+}
+Guidelines:
+- Keep neutral, fact-based tone.
+- If info is missing, leave empty strings.

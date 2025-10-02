@@ -1,0 +1,7 @@
+feedparser
+python-dotenv
+pyyaml
+pydantic
+requests
+beautifulsoup4
+feedfinder2

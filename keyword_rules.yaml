@@ -1,0 +1,232 @@
+# keyword_rules.yaml
+version: 1
+
+# If none of these appear, we ignore the item (pre-filter)
+anchors_include:
+  - climate
+  - biodiversity
+  - ecosystem
+  - decarbon
+  - energy
+  - water
+  - food system
+  - agriculture
+  - soil
+  - forestry
+  - wildfire
+  - flood
+  - drought
+  - pollution
+  - air quality
+  - circular
+  - regenerative
+  - rewild
+  - restoration
+  - just transition
+  - degrowth
+  - sustainability
+  - resilience
+  - adaptation
+  - heat pump
+  - heatwave
+  - migration
+  - ocean
+  - coastal
+  - fisheries
+  - urban
+  - housing
+  - transport
+  - mobility
+
+# Universal noise filters (drop if any of these appear)
+anchors_exclude:
+  - subscription renewal
+  - policy renewal notice
+  - insurance renewal
+  - license renewal
+  - season ticket renewal
+  - membership renewal
+  - renew your subscription
+  - renewal fee
+  - auto-renew
+  - coupon
+  - sale
+  - celebrity
+  - sports transfer
+  - match report
+
+collapse:
+  include:
+    - collapse
+    - breakdown
+    - failure
+    - shortage
+    - insecurity
+    - crisis
+    - shock
+    - outage
+    - disruption
+    - displacement
+    - famine
+    - hunger
+    - wildfire
+    - drought
+    - flood
+    - heatwave
+    - storm
+    - bleaching
+    - die-off
+    - extinction
+    - desertification
+    - deforestation
+    - soil erosion
+    - topsoil loss
+    - fish kill
+    - toxic spill
+    - pollution surge
+    - conflict
+    - instability
+    - debt crisis
+    - default
+    - price spike
+    - blackout
+    - grid failure
+    - biodiversity loss
+  exclude:
+    - controlled demolition
+    - collapse of subscription
+    - stock photo
+
+renewal:
+  include:
+    - regenerative
+    - restoration
+    - rewild
+    - reforestation
+    - afforestation
+    - peatland restoration
+    - community-owned
+    - cooperative
+    - energy cooperative
+    - citizen assembly
+    - participatory budgeting
+    - circular economy
+    - reuse
+    - repair
+    - refill
+    - right to repair
+    - agroecology
+    - agroforestry
+    - permaculture
+    - soil health
+    - indigenous-led
+    - nature positive
+    - biodiversity net gain
+    - living lab
+    - transition town
+    - microgrid
+    - district heating
+    - heat pump
+    - retrofit
+    - passive house
+    - urban greening
+    - sponge city
+    - wetland creation
+    - blue-green infrastructure
+    - social innovation
+    - solidarity economy
+  exclude:
+    - subscription renewal
+    - license renewal
+    - visa renewal
+    - contract renewal
+    - season ticket renewal
+
+proximity:
+  include:
+    - pilot
+    - prototype
+    - trial
+    - demonstration
+    - grant
+    - incubator
+    - accelerator
+    - protected niche
+    - testbed
+    - sandbox
+    - coalition
+    - network
+    - consortium
+    - memorandum of understanding
+    - pledge
+    - roadmap
+    - strategy
+    - draft bill
+    - white paper
+    - consultation
+    - stakeholder engagement
+    - capacity building
+  exclude: []
+
+# Lightweight mapping from matched terms → STEEPLE buckets
+pestle_map:
+  Environmental:
+    - climate
+    - biodiversity
+    - ecosystem
+    - reforestation
+    - rewild
+    - restoration
+    - flood
+    - drought
+    - wildfire
+    - pollution
+    - soil
+    - ocean
+  Social:
+    - community
+    - cooperative
+    - citizen
+    - indigenous
+    - justice
+    - housing
+    - migration
+    - inequality
+    - health
+  Technological:
+    - heat pump
+    - microgrid
+    - district heating
+    - retrofit
+    - passive house
+    - sensor
+    - battery
+    - storage
+    - smart grid
+  Economic:
+    - price
+    - funding
+    - grant
+    - investment
+    - subsidy
+    - circular economy
+    - solidarity economy
+  Political:
+    - bill
+    - policy
+    - regulation
+    - roadmap
+    - strategy
+    - consultation
+    - minister
+  "Legal & Regulatory":
+    - law
+    - act
+    - regulation
+    - mandate
+    - standard
+  Ethical:
+    - rights
+    - fairness
+    - equity
+    - stewardship

@@ -1,0 +1,24 @@
+environment_systems:
+  - https://www.resilience.org/feed/
+  - https://earthbound.report/feed/
+  - https://www.noemamag.com/feed/
+  - https://www.carbonbrief.org/feed/
+  - https://news.mongabay.com/feed/
+  - https://www.theguardian.com/environment/rss
+  - https://feeds.bbci.co.uk/news/science_and_environment/rss.xml
+  - https://www.iied.org/rss.xml
+  - https://www.e3g.org/feed/
+  - https://www.nature.com/natsustain.rss
+
+culture_society_futures:
+  - https://sentiers.media/feed/
+  - https://unevenearth.org/feed/
+  - https://clarejfarrell.substack.com/feed
+  - https://johanneskleske.com/feed/
+  - https://www.itsnicethat.com/feed
+
+cities_innovation_policy:
+  - https://www.c40.org/feed/
+  - https://restofworld.org/feed/
+  - https://www.downtoearth.org.in/rss
+  - https://www.brookings.edu/topic/climate-change/feed/
